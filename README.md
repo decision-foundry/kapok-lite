@@ -6,6 +6,7 @@ Six sheets: Overview, Transactions, Bills, Budget, Year, Goals. Data stays in `l
 
 ## Files
 
+- `index.html` — copy of the current build, at the repo root so Cloudflare Pages can serve it (run `python3 build.py && cp dist/kapok-lite-ui-v2.html index.html` after changes).
 - `dist/kapok-lite-ui-v2.html` — current build (redesigned interface, DM Sans embedded).
 - `dist/kapok-lite.html` — original v1 interface, kept for reference.
 - `src/` — sources: `engine.js` (calculation engine), `app-core.js` / `views.js` / `dialogs.js` (UI), `style.css`, `fonts.css`, `shell.html`, `demo.js`, `starter.js`.
